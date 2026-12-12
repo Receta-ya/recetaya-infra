@@ -58,6 +58,3 @@ valida automáticamente la plantilla mediante cfn-lint.
 
 La actualización del stack AWS requiere ejecución
 manual autorizada para evitar cambios no controlados.
-
-Consulta [la guía de CloudFormation](cloudformation/README.md)
-para conocer los recursos y su configuración.
